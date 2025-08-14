@@ -22,4 +22,4 @@ module.exports = {
     verbose: true,
     clearMocks: true,
     restoreMocks: true
-}; 
+};
